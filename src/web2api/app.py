@@ -4,15 +4,15 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 from fastapi.openapi.docs import get_swagger_ui_html
+from loguru import logger
 
 from .api.routes import messages, auth, chat
 from .services.message_service import MessageService
 from .utils.config import get_settings
-from .utils.logger import setup_logger, get_logger
+from .utils.logger import setup_logger
 
 settings = get_settings()
 setup_logger()
-logger = get_logger()
 
 message_service = MessageService()
 

@@ -10,9 +10,7 @@ import uuid
 
 from ..middleware.auth import verify_api_key
 from ...services.message_service import get_message_service
-from ...utils.logger import get_logger
-
-logger = get_logger()
+from loguru import logger
 
 router = APIRouter(prefix="/v1", tags=["chat"])
 

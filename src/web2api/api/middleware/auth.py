@@ -1,10 +1,9 @@
 from fastapi import Request, HTTPException, Depends
 from fastapi.security import APIKeyHeader, HTTPAuthorizationCredentials, HTTPBearer
 from typing import Optional
+from loguru import logger
 from ...utils.config import get_settings
-from ...utils.logger import get_logger
 
-logger = get_logger()
 settings = get_settings()
 
 api_key_header = APIKeyHeader(name="X-API-Key", auto_error=False)

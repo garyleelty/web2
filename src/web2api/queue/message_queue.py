@@ -4,9 +4,7 @@ from dataclasses import dataclass, field
 from datetime import datetime
 from enum import Enum
 import heapq
-from ..utils.logger import get_logger
-
-logger = get_logger()
+from loguru import logger
 
 
 class MessagePriority(int, Enum):

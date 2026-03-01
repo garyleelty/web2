@@ -2,10 +2,9 @@ import asyncio
 import functools
 from typing import Callable, TypeVar, Any
 from tenacity import retry, stop_after_attempt, wait_exponential, retry_if_exception_type
-from .logger import get_logger
+from loguru import logger
 
 T = TypeVar("T")
-logger = get_logger()
 
 
 def with_retry(

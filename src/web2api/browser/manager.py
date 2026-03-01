@@ -1,11 +1,10 @@
 from playwright.async_api import async_playwright, Browser, BrowserContext, Page, Playwright
 from typing import Optional, Dict, Any
+from loguru import logger
 from ..utils.config import get_settings
-from ..utils.logger import get_logger
 from .session import SessionManager
 import asyncio
 
-logger = get_logger()
 settings = get_settings()
 
 

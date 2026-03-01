@@ -1,11 +1,11 @@
 import uvicorn
+from loguru import logger
 from web2api.app import app
 from web2api.utils.config import get_settings
-from web2api.utils.logger import setup_logger, get_logger
+from web2api.utils.logger import setup_logger
 
 settings = get_settings()
 setup_logger()
-logger = get_logger()
 
 
 def main():

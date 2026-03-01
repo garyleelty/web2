@@ -1,12 +1,10 @@
 import asyncio
 from typing import Optional, Dict, Any
+from loguru import logger
 from ..browser.manager import BrowserManager
 from ..queue.message_queue import MessageQueue, Message, MessagePriority, MessageStatus
 from ..adapters.base import BaseAdapter
 from ..adapters.doubao import DoubaoAdapter
-from ..utils.logger import get_logger
-
-logger = get_logger()
 
 
 class MessageService:

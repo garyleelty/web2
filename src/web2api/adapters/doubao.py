@@ -1,13 +1,11 @@
 from .base import BaseAdapter, PlatformInfo, LoginStatus
 from playwright.async_api import Page, Route, Request
 from typing import Dict, AsyncGenerator, Optional
-from ..utils.logger import get_logger
+from loguru import logger
 from ..utils.retry import with_retry
 import asyncio
 import uuid
 import json
-
-logger = get_logger()
 
 
 class DoubaoAdapter(BaseAdapter):

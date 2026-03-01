@@ -4,12 +4,11 @@ import os
 from pathlib import Path
 from typing import Optional, List, Dict, Any
 from cryptography.fernet import Fernet
+from loguru import logger
 from ..utils.config import get_settings
-from ..utils.logger import get_logger
 import base64
 import hashlib
 
-logger = get_logger()
 settings = get_settings()
 
 

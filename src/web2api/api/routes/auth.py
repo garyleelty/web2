@@ -1,11 +1,9 @@
 from fastapi import APIRouter, Depends, HTTPException, Query
 from typing import Optional
+from loguru import logger
 from ..schemas.messages import LoginInitResponse, LoginStatusResponse, ErrorResponse
 from ..middleware.auth import verify_api_key
 from ...services.message_service import get_message_service
-from ...utils.logger import get_logger
-
-logger = get_logger()
 
 router = APIRouter(prefix="/v1/auth", tags=["authentication"])
 
